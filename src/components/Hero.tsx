@@ -2,9 +2,9 @@ import React from 'react'
 
 function Hero() {
     return (
-        <section className="relative overflow-hidden bg-black text-white pt-28 pb-24">
+        <section className="relative overflow-hidden bg-black text-white pt-28 24 bg-[url('bg.png')] bg-cover bg-center">
             {/* Diagonal glow like the design */}
-            <div className="pointer-events-none absolute -left-56 -top-40 h-[44rem] w-[56rem] rotate-[-25deg] rounded-full bg-gradient-to-r from-indigo-600 via-blue-500 to-cyan-400 opacity-30 blur-3xl" />
+            {/*<div className="pointer-events-none absolute -left-56 -top-40 h-[44rem] w-[56rem] rotate-[-25deg] rounded-full bg-gradient-to-r from-indigo-600 via-blue-500 to-cyan-400 opacity-30 blur-3xl" />*/}
             <div className="mx-auto max-w-7xl px-4 text-center">
                 {/* Title */}
                 <h1 className="text-4xl md:text-6xl font-black leading-tight tracking-tight">
@@ -26,7 +26,7 @@ function Hero() {
                     {/* Avatars + text */}
                     <div className="flex items-center gap-3">
                         <div className="flex -space-x-3">
-                            {["#fca5a5","#fde047","#60a5fa","#c084fc","#34d399"].map((c, idx) => (
+                            {["#fca5a5", "#fde047", "#60a5fa", "#c084fc", "#34d399"].map((c, idx) => (
                                 <div key={idx} className="h-8 w-8 rounded-full ring-2 ring-black" style={{ backgroundColor: c }} />
                             ))}
                         </div>
@@ -40,7 +40,6 @@ function Hero() {
                 {/* About / cards container */}
                 <div className="mt-12 w-full max-w-5xl mx-auto rounded-2xl border border-white/10 bg-[rgba(20,20,20,0.65)] p-6 md:p-8 text-left relative overflow-hidden">
                     {/* diagonal glow */}
-                    <div className="pointer-events-none absolute -right-40 -top-24 h-[36rem] w-[46rem] rotate-[-10deg] rounded-full bg-gradient-to-r from-indigo-700 via-blue-500 to-cyan-400 opacity-40 blur-3xl" />
 
                     {/* Top content */}
                     <div className="relative grid gap-6 md:grid-cols-2 md:items-start">

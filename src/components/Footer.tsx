@@ -3,10 +3,10 @@ import React from 'react'
 function Footer() {
     return (
         <footer id="contact" className="relative bg-black text-white pt-16 pb-10 overflow-hidden">
-            <div className="pointer-events-none absolute -bottom-40 left-1/2 -translate-x-1/2 h-[36rem] w-[60rem] rounded-full bg-gradient-to-t from-indigo-600/40 to-cyan-400/30 blur-3xl" />
+            <div className="pointer-events-none absolute -bottom-40 left-1/2 -translate-x-1/2 h-[36rem] w-[60rem] rounded-full " />
             <div className="mx-auto max-w-7xl px-4 grid gap-10 md:grid-cols-4 relative">
                 <div>
-                    <div className="h-8 w-8 rounded bg-blue-500 mb-3" />
+                    <img className="rounded  mb-3" src='logo.png' />
                     <p className="text-white/70 text-sm max-w-xs">Robust cybersecurity engineering for modern product teams.</p>
                 </div>
                 <div>

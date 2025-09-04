@@ -2,9 +2,7 @@ import React from 'react'
 
 function ServiceCards() {
     return (
-        <section id="services" className="relative overflow-hidden bg-black text-white py-24">
-            {/* top-right glow */}
-            <div className="pointer-events-none absolute -right-40 -top-32 h-[36rem] w-[50rem] rotate-[20deg] rounded-[6rem] bg-gradient-to-b from-indigo-700 via-blue-600 to-cyan-400 opacity-40 blur-3xl" />
+        <section id="services" className="relative overflow-hidden bg-black text-white py-24 bg-[url('bg.png')] bg-cover bg-center">
 
             <div className="relative mx-auto max-w-6xl px-4 text-center">
                 <h2 className="text-3xl md:text-6xl font-extrabold">Services. But not the Usuals.</h2>
