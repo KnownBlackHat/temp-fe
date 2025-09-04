@@ -1,34 +1,30 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import React from 'react'
+import Header from './components/Header'
+import Hero from './components/Hero'
+import ProcessSection from './components/ProcessSection'
+import ServiceCards from './components/ServiceCards'
+import TeamMember from './components/TeamMember'
+import Pricing from './components/Pricing'
+import Niva from './components/Niva'
+import Footer from './components/Footer'
 
 function App() {
-    const [count, setCount] = useState(0)
-
     return (
-        <>
-            <div>
-                <a href="https://vite.dev" target="_blank">
-                    <img src={viteLogo} className="logo" alt="Vite logo" />
-                </a>
-                <a href="https://react.dev" target="_blank">
-                    <img src={reactLogo} className="logo react" alt="React logo" />
-                </a>
-            </div>
-            <h1>Vite + React</h1>
-            <div className="card bg-red-600">
-                <button onClick={() => setCount((count) => count + 1)}>
-                    count is {count}
-                </button>
-                <p>
-                    Edit <code>src/App.tsx</code> and save to test HMR
-                </p>
-            </div>
-            <p className="read-the-docs">
-                Click on the Vite and React logos to learn more
-            </p>
-        </>
+        <div className="relative min-h-screen bg-black text-white overflow-hidden">
+            {/* thin gradient ribbons across the page */}
+            <div className="pointer-events-none absolute -left-20 top-28 h-[12px] w-[130vw] rotate-[-18deg] bg-gradient-to-r from-cyan-300 via-blue-500 to-indigo-700 opacity-60 blur-sm" />
+            <div className="pointer-events-none absolute -right-24 top-[60%] h-[12px] w-[140vw] rotate-[16deg] bg-gradient-to-r from-indigo-700 via-blue-500 to-cyan-300 opacity-60 blur-sm" />
+            <Header />
+            <main className="relative">
+                <Hero />
+                <ProcessSection />
+                <ServiceCards />
+                <Pricing />
+                <Niva />
+                <TeamMember />
+            </main>
+            <Footer />
+        </div>
     )
 }
 
